@@ -209,7 +209,7 @@
 	password (必要参数)			- 用户密码
 	extra_data (可选参数 - SDK 联运统计所用)	- 额外参数，其中包含：
 		game_server_id (可选参数)	- 服务器id
-		cps_id (可选参数)	- 渠道id （任玩堂 - Appgame）
+		cps_id (可选参数)	- 渠道id （ - Appgame）
 		device_id (可选参数)	- 设备id
 		sdk_version (可选参数)	- SDK版本
 		device (可选参数)	- 设备类型
@@ -335,7 +335,7 @@
 	password (必要参数)			- 用户密码
 	extra_data (可选参数 - SDK 联运统计所用)	- 额外参数，其中包含：
 		game_server_id (可选参数)	- 服务器id
-		cps_id (可选参数)	- 渠道id （任玩堂 - Appgame）
+		cps_id (可选参数)	- 渠道id （ - Appgame）
 		device_id (可选参数)	- 设备id
 		sdk_version (可选参数)	- SDK版本
 		device (可选参数)	- 设备类型
@@ -444,7 +444,7 @@ password (可选参数)			- 密码。为必填
 captcha (可选参数)			- 手机验证码。为必填
 extra_data (可选参数)		- 额外参数，SDK 联运统计所用，其中包含：
 	game_server_id (可选参数)	- 服务器id
-	cps_id (可选参数)	- 渠道id （任玩堂 - Appgame）
+	cps_id (可选参数)	- 渠道id （ - Appgame）
 	device_id (可选参数)	- 设备id
 	sdk_version (可选参数)	- SDK版本
 	device (可选参数)	- 设备类型
@@ -490,7 +490,7 @@ extra_data (可选参数)		- 额外参数，SDK 联运统计所用，其中包�
 	scope (必要参数)			- 客户端想要获取资源的权限代码，可同时指定多个，用逗号分隔：目前只有 userinfo (用户信息)
 	password (必要参数)			- 用户密码
 	extra_data (可选参数 - SDK 联运统计所用)	- 额外参数，其中包含：
-		cps_id (可选参数)	- 渠道id （任玩堂 - Appgame）
+		cps_id (可选参数)	- 渠道id （ - Appgame）
 		game_server_id (可选参数)	- 服务器id 
 		device_id (可选参数)	- 设备id
 		sdk_version (可选参数)	- SDK版本
